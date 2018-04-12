@@ -27,7 +27,7 @@
 ## Basada en la teoría de grafos. Consiste en la especificación del flujo de datos entre operaciones. Las variables se encuentran ligadas a las operaciones que proporcionan sus valores. Un cambio de valor de una variable se propaga a todas las operaciones en que participa. Un dato, las hojas de cálculo se basan en este modelo.
 ***
 # ***_Programación Dinámica_**
-## La Programación Dinámica resuelve un problema global, descomponiéndolo en etapas que se enlazan mediante cálculos recursivos de manera que se genere una relación optima factible a todo el problema.
+## La Programación Dinámica resuelve un problema global, descomponiéndolo en etapas que se enlazan mediante cálculos recursivos de manera que se genere una relación óptima factible a todo el problema.
 ***
 # ***_Programación Dinámica por eventos_**
 ## El flujo del programa está determinado por sucesos externos (por ejemplo, una acción del usuario).
