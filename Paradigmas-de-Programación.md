@@ -1,4 +1,5 @@
 ![Imagen de código binario](http://www.4rsoluciones.com/wp-content/uploads/2016/03/Paradigma-de-programacion.jpg)
+### Imagen de Código Binario
 ***
 # ***_Definición de paradigma de programación_**
 ## Empecemos con unas definiciones de lo que es un paradigma: ejemplo, modelo a seguir o marco de referencia que están definidos por un conjunto de creencias. Ahora, llevando este concepto a la programación, un paradigma de programación es un ejemplo de cómo programar, bueno, eso en términos sencillos. Con un poco más de vocabulario podemos manifestar que esta clase de paradigmas son una propuesta, adoptada por la comunidad de desarrolladores, que provee de visión y métodos específicos que guían al individuo, al momento de construir su programa o brindar soluciones a problemas delimitados en el software.
